@@ -1,0 +1,13 @@
+{
+  "name": "simple-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal web proxy (no dependencies)",
+  "main": "proxy-server.js",
+  "scripts": {
+    "start": "node proxy-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
